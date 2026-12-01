@@ -173,3 +173,10 @@
 ## 第30回（2026-11-25、11-27導線復旧）
 - [メタノイア](../articles/religious-terms/2026-11-25-metanoia.md)
 - [HP版](../articles/religious-terms/index.html#metanoia-title)
+
+## 2026-12-01（復旧）
+- [シュクル](../articles/religious-terms/2026-12-01-shukr.md) ／ [HP](../articles/religious-terms/index.html#shukr-title)
+
+## 2026-12-02
+- [五随念――時間が有限なら、急ぐべき？](../articles/religious-terms/2026-12-02-five-reflections.md) ／ [HP](../articles/religious-terms/index.html#five-reflections-title)
+- AN 5.57英訳確認。経典未昇格。
