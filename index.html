@@ -3,32 +3,50 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>papanda925｜動かして学ぶ技術サンプル</title>
-  <meta name="description" content="Windows、Excel VBA、PowerShell、ネットワークの実用サンプルと技術記事を探せます。">
+  <title>papanda925 | IT・自動化を動かして学ぶ</title>
+  <meta name="description" content="Windows、Excel VBA、PowerShell、Web、ネットワーク。日本語の技術記事と、手元で動かせるサンプルへの入口です。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="papanda925 | IT・自動化を動かして学ぶ">
+  <meta property="og:description" content="技術記事を読む、ブラウザーで試す、GitHubでコードを見る。">
   <link rel="canonical" href="https://papanda925.github.io/">
-  <link rel="stylesheet" href="stylesheet.css">
+  <link rel="stylesheet" href="/stylesheet.css">
 </head>
 <body>
-  <header class="bar">
+  <a class="skip" href="#main">本文へ移動</a>
+  <header class="site-header">
     <div class="wrap navigation">
-      <a class="brand" href="/">papanda925</a>
+      <a class="brand" href="/">papanda925<span>技術教材ポータル</span></a>
       <nav aria-label="メインナビゲーション">
-        <a href="#projects">教材一覧</a>
+        <a href="#projects">テーマ別教材</a>
+        <a href="#learning">演習・読みもの</a>
         <a href="https://github.com/papanda925">GitHub</a>
       </nav>
     </div>
   </header>
-  <main class="wrap">
-    <section class="intro" aria-labelledby="intro">
-      <h1 id="intro">動かして学ぶ技術サンプル</h1>
-      <p>Windows、Excel VBA、PowerShell、ネットワークを中心に、コードを実行して動作を確かめられる教材を公開しています。</p>
-      <div class="actions">
-        <a class="primary" href="https://papanda925.github.io/Daily-Code-Samples/">Daily Codeを開く</a>
-        <a href="https://papanda925.com/">技術ブログを読む</a>
+  <main class="wrap" id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div>
+        <p class="eyebrow">技術記事・実行サンプル</p>
+        <h1 id="hero-title">IT・自動化を<br>動かして学ぶ</h1>
+        <p class="lede">Windows、Excel VBA、PowerShell、Web、ネットワーク。手順を読んで、サンプルで試し、仕事や学習に応用するための日本語の入口です。</p>
+        <div class="actions">
+          <a class="button primary" href="https://papanda925.github.io/Daily-Code-Samples/">ブラウザー教材を探す</a>
+          <a class="button" href="https://papanda925.com/">技術ブログを読む</a>
+        </div>
       </div>
+      <aside class="route" aria-label="目的別の入口">
+        <p class="route-title">何から始める？</p>
+        <ol>
+          <li><a href="https://papanda925.com/">調べたい<span>技術ブログで手順や違いを読む</span></a></li>
+          <li><a href="https://papanda925.github.io/Daily-Code-Samples/">試したい<span>Daily Codeの実行サンプルを探す</span></a></li>
+          <li><a href="#projects">作りたい<span>テーマ別にコードと利用条件を見る</span></a></li>
+        </ol>
+      </aside>
     </section>
-    <section id="projects" aria-labelledby="project-title">
-      <h2 id="project-title">テーマから探す</h2>
+    <section id="projects" class="section" aria-labelledby="project-title">
+      <p class="eyebrow">コードと解説</p>
+      <h2 id="project-title">テーマから教材を探す</h2>
+      <p class="section-note">GitHubの各教材で、実行環境・手順・利用条件を確認できます。</p>
       <div class="groups">
         <section class="group">
           <h3>Excel VBA・ネットワーク</h3>
@@ -60,16 +78,20 @@
           </ul>
         </section>
       </div>
-      <p><a href="https://github.com/papanda925?tab=repositories">すべての公開リポジトリ</a></p>
+      <p class="more"><a href="https://github.com/papanda925?tab=repositories">すべての公開リポジトリを見る</a></p>
     </section>
-    <section aria-labelledby="other-title">
+    <section id="learning" class="section" aria-labelledby="other-title">
+      <p class="eyebrow">演習・読みもの</p>
       <h2 id="other-title">その他の公開教材</h2>
       <ul class="other">
-        <li><a href="/mo211/">Excel MO-211 演習</a></li>
-        <li><a href="/philosophy/">宗教・哲学の研究ノート</a></li>
+        <li><a href="/mo211/"><strong>Excel MO-211 演習</strong><span>Excelの操作を問題で確かめる。</span></a></li>
+        <li><a href="/philosophy/"><strong>宗教・哲学の研究ノート</strong><span>用語や考え方を読み比べる。</span></a></li>
       </ul>
     </section>
   </main>
-  <footer class="wrap">papanda925</footer>
+  <footer class="wrap footer">
+    <span>papanda925</span>
+    <a href="https://github.com/papanda925">GitHubプロフィール</a>
+  </footer>
 </body>
 </html>
