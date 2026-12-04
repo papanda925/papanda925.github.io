@@ -180,3 +180,7 @@
 ## 2026-12-02
 - [五随念――時間が有限なら、急ぐべき？](../articles/religious-terms/2026-12-02-five-reflections.md) ／ [HP](../articles/religious-terms/index.html#five-reflections-title)
 - AN 5.57英訳確認。経典未昇格。
+
+## 2026-12-04（夜に朝草案復旧）
+- [正精進――頑張る方向は合っている？](../articles/religious-terms/2026-12-04-right-effort.md) ／ [HP](../articles/religious-terms/index.html#right-effort-title)
+- SN 45.8英訳確認。経典未昇格。
