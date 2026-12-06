@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>請求一覧・条件付きURLの練習</title>
+<style>body{font:1rem/1.6 system-ui,sans-serif;color:#18202a;background:#fff;max-width:44rem;margin:1.5rem auto;padding:0 1rem} label,select,button{margin:.35rem .3rem .35rem 0}select,button{font:inherit;padding:.4rem;color:#18202a;background:#f1f6ff;border:1px solid #496184;border-radius:.25rem}table{border-collapse:collapse}th,td{padding:.3rem .7rem;border:1px solid #8b9bb1;text-align:left}a{overflow-wrap:anywhere}output{display:block}</style>
+</head><body>
+<h1>請求一覧・条件付きURLの練習</h1>
+<p>営業部と未処理を選び、1件・12,000円になるかを見ます。次に「条件付きURLを作る」を押し、表示されたリンクを開いてください。すべて架空データです。</p>
+<label for="dep">部署</label><select id="dep"><option value="all">すべて</option><option value="sales">営業部</option><option value="general">総務部</option><option value="accounts">経理部</option></select>
+<label for="st">状態</label><select id="st"><option value="all">すべて</option><option value="open">未処理</option><option value="done">処理済み</option></select>
+<button type="button" id="link">条件付きURLを作る</button> <button type="button" id="reset">条件を初期化</button>
+<p id="note" role="status"></p>
+<p><a id="preview" hidden>この条件で開き直す</a></p>
+<output id="sum" aria-live="polite"></output>
+<table id="table"><caption>架空の請求明細</caption><thead><tr><th scope="col">部署</th><th scope="col">状態</th><th scope="col">請求額</th></tr></thead><tbody id="rows"></tbody></table>
+<script>
+"use strict";
+const byId = id => document.getElementById(id);
+const dep = byId("dep"), st = byId("st"), rows = byId("rows"), preview = byId("preview");
+const names = {sales:"営業部", general:"総務部", accounts:"経理部", open:"未処理", done:"処理済み"};
+const sample = [["sales","open",12000],["general","done",8500],["sales","done",15000],["general","open",4200],["accounts","open",9800]];
+const money = n => n.toLocaleString("ja-JP") + "円";
+function read(params, key, control) {
+  const values = params.getAll(key);
+  if (!values.length) return "all";
+  return values.length === 1 && Array.from(control.options).some(o => o.value === values[0]) ? values[0] : null;
+}
+function show(active) {
+  rows.replaceChildren();
+  byId("table").hidden = !active;
+  byId("link").disabled = !active;
+  if (!active) {
+    byId("sum").textContent = "結果は表示していません。条件を初期化してください。";
+    return;
+  }
+  const present = sample.filter(([d,s]) => (dep.value==="all" || d===dep.value) && (st.value==="all" || s===st.value));
+  for (const [d,s,n] of present) {
+    const row = rows.insertRow();
+    for (const cell of [names[d],names[s],money(n)]) row.insertCell().textContent = cell;
+  }
+  byId("sum").textContent = present.length + "件、" + money(present.reduce((sum, x) => sum + x[2], 0));
+}
+const params = new URLSearchParams(location.search);
+const d = read(params,"department",dep), s = read(params,"status",st);
+let active = d !== null && s !== null;
+if (active) { dep.value=d; st.value=s; }
+else { byId("note").textContent = "URLに未知または重複した検索条件があります。"; }
+function changed() { preview.hidden=true; show(active); }
+dep.addEventListener("change",changed);
+st.addEventListener("change",changed);
+byId("reset").addEventListener("click", () => {
+  active=true; dep.value="all"; st.value="all"; byId("note").textContent="画面の条件を初期化しました。";
+  changed();
+});
+byId("link").addEventListener("click", () => {
+  const url = new URL(location.href);
+  url.search = "";
+  url.hash = "";
+  url.searchParams.set("department",dep.value);
+  url.searchParams.set("status",st.value);
+  preview.href=url.href;
+  preview.textContent=url.href;
+  preview.hidden=false;
+  byId("note").textContent = url.protocol==="file:" ? "ローカルの練習用URLです。他のPCには送っても開けません。" : "同じページへアクセスできる場合にだけ、この条件を復元できます。";
+});
+show(active);
+</script></body></html>
