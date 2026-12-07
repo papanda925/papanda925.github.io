@@ -184,3 +184,7 @@
 ## 2026-12-04（夜に朝草案復旧）
 - [正精進――頑張る方向は合っている？](../articles/religious-terms/2026-12-04-right-effort.md) ／ [HP](../articles/religious-terms/index.html#right-effort-title)
 - SN 45.8英訳確認。経典未昇格。
+
+## 2026-12-07（12月8日復旧）
+- [不放逸――注意深く生きるなら、休んではいけない？](../articles/religious-terms/2026-12-07-appamada.md) ／ [HP](../articles/religious-terms/index.html#appamada-title)
+- ダンマパダ21–32英訳確認。経典未昇格。
