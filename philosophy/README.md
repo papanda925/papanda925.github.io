@@ -49,3 +49,9 @@
 最新研究（2026-11-27復旧）：[メタノイア研究](research/2026-11-25-evening-metanoia-action-repair.md)、[宗教用語第30回](articles/religious-terms/2026-11-25-metanoia.md)。
 
 このREADMEは入口であり、詳細研究は `research/`、原則は `principles/`、得度制度は `tokudo/` に蓄積する。
+
+## 2026-12-08 復旧研究案内
+- [12月7日朝：不放逸](research/2026-12-07-appamada.md)
+- [12月7日夜：不放逸と心の余裕](research/2026-12-07-evening-appamada-and-rest.md)
+- [12月7日の言葉](daily-words/2026-12-07.md)
+- 原典独立照合・正式記事化は未完了。
