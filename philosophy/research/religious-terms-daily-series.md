@@ -200,3 +200,7 @@
 ## 2026-12-17（12月17日補完・復旧）
 - [フィロクセニア（歓待）――歓迎するなら、何でも受け入れるべき？](../articles/religious-terms/2026-12-17-philoxenia.md) ／ [HP](../articles/religious-terms/index.html#philoxenia-title)
 - 朝記事の原本がなく、同日夜に新規補完。ローマ12:13・ヘブライ13:2のギリシア語本文を確認。 経典未昇格。
+
+## 2026-12-13（12月18日補完）
+- [言葉の修練](../articles/religious-terms/2026-12-13-vangmaya-tapas.md) ／ [HP](../articles/religious-terms/index.html#vangmaya-tapas-title)
+- 朝研究から補完。原典独立再照合未了。
