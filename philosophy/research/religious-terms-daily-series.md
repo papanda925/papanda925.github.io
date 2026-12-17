@@ -188,3 +188,15 @@
 ## 2026-12-07（12月8日復旧）
 - [不放逸――注意深く生きるなら、休んではいけない？](../articles/religious-terms/2026-12-07-appamada.md) ／ [HP](../articles/religious-terms/index.html#appamada-title)
 - ダンマパダ21–32英訳確認。経典未昇格。
+
+## 2026-12-15（12月17日補完・復旧）
+- [上善若水――争わないなら、反対してはいけない？](../articles/religious-terms/2026-12-15-josenzuisui.md) ／ [HP](../articles/religious-terms/index.html#josenzuisui-title)
+- 朝研究から12月17日復旧。『老子』第8章、版本・諸派の網羅比較は未了。 経典未昇格。
+
+## 2026-12-16（12月17日補完・復旧）
+- [ピルケー・アヴォート――本当に賢い人とは？](../articles/religious-terms/2026-12-16-pirkei-avot.md) ／ [HP](../articles/religious-terms/index.html#pirkei-avot-title)
+- ミシュナー4:1（文献名を題材とする回）、注釈を検索取得結果で確認。12月17日に公開導線・4 Essenceを整備。 経典未昇格。
+
+## 2026-12-17（12月17日補完・復旧）
+- [フィロクセニア（歓待）――歓迎するなら、何でも受け入れるべき？](../articles/religious-terms/2026-12-17-philoxenia.md) ／ [HP](../articles/religious-terms/index.html#philoxenia-title)
+- 朝記事の原本がなく、同日夜に新規補完。ローマ12:13・ヘブライ13:2のギリシア語本文を確認。 経典未昇格。
