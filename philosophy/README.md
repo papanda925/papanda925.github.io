@@ -55,3 +55,10 @@
 - [12月7日夜：不放逸と心の余裕](research/2026-12-07-evening-appamada-and-rest.md)
 - [12月7日の言葉](daily-words/2026-12-07.md)
 - 原典独立照合・正式記事化は未完了。
+
+## 2026-12-17 復旧研究案内
+- [12月15日 上善若水と不争](research/2026-12-15-water-noncontention.md) ／ [夜：負担を増やさないリーダーシップ](research/2026-12-15-evening-noncontention-leadership.md)
+- [12月16日 ピルケー・アヴォート](research/2026-12-16-pirkei-avot-learning.md)
+- [12月17日 フィロクセニアと歓迎・境界（新規補完）](research/2026-12-17-philoxenia-welcome-boundaries.md)
+- [宗教用語連載](articles/religious-terms/index.html) ／ [研究索引](research/README.md) ／ [復旧台帳](research/recovery-status.md)
+- 12月17日の朝原稿は未確認のため同日夜に新規補完。経典未昇格。
