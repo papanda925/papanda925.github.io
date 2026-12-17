@@ -204,3 +204,7 @@
 ## 2026-12-13（12月18日補完）
 - [言葉の修練](../articles/religious-terms/2026-12-13-vangmaya-tapas.md) ／ [HP](../articles/religious-terms/index.html#vangmaya-tapas-title)
 - 朝研究から補完。原典独立再照合未了。
+
+## 2026-12-11（第21回補足・12月18日補完）
+- [支え合う忍耐](../articles/religious-terms/2026-12-11-sabr-mutual-counsel.md) ／ [公開用HTML](../articles/religious-terms/index.html#sabr-mutual-title)
+- 新規番号なし。103:3再照合済み。
