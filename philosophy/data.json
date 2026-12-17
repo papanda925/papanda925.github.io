@@ -1,19 +1,25 @@
 {
   "updated": "2026-12-17",
-  "version": "0.4.67",
+  "version": "0.4.68",
   "project": {
     "title": "Human × AI Philosophy Lab",
     "subtitle": "世界の宗教・哲学・生き方から、人間とAIエージェントに使えるエッセンスを抽出する"
   },
   "daily": {
-    "theme": "ピルケー・アヴォートと学ぶ姿勢",
-    "human": "誰からも学べる余地を残す。",
-    "agent": "発言者の肩書と根拠の強さを区別する。",
-    "calm": "知らないことを認めても価値は減らない。",
-    "humor": "新人に教えるつもりで画面を開いたら、新人にショートカットを教わった。",
+    "theme": "フィロクセニアと歓迎・境界（12月17日補完）",
+    "human": "初めて来た人が困らない入口を作る。",
+    "agent": "歓迎とアクセス権限を分け、必要な案内を届ける。",
+    "calm": "完璧なおもてなしより、相手が安心できる一つを選ぶ。",
+    "humor": "初めて来た人のために案内板を増やしたら、案内板の地図が必要になった。",
     "humor_type": "生活あるある"
   },
   "updates": [
+    {
+      "date": "2026-12-17",
+      "title": "12月15〜17日の欠落復旧と研究索引の整備",
+      "summary": "12/15の日次と連載を朝研究から復旧。12/16の4 Essenceと記事の導線を完結。12/17は朝の原稿がなく新規補完研究・日次・連載を同日作成。既存研究62件・新規1件を公開索引へ追加。経典昇格なし。",
+      "type": "research"
+    },
     {
       "date": "2026-12-14",
       "title": "12月13日の言葉を公開データへ復旧",
@@ -461,11 +467,526 @@
   ],
   "research": [
     {
+      "date": "2026-12-17",
+      "title": "フィロクセニア（歓待）と入口の設計",
+      "summary": "ローマ12:13・ヘブライ13:2。歓迎と操作権限を区別する独自応用。朝の原稿復元ではなく新規補完研究。",
+      "tags": [
+        "Christianity",
+        "Hospitality",
+        "Boundaries"
+      ],
+      "path": "research/2026-12-17-philoxenia-welcome-boundaries.md"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "2026-12-16 朝研究 — ピルケー・アヴォートと学ぶ姿勢",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-16-pirkei-avot-learning.md"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "2026-12-15 夜研究 — 不争と負担を増やさないリーダーシップ",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-15-evening-noncontention-leadership.md"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "2026-12-15 朝研究 — 上善若水と不争",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-15-water-noncontention.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "2026-12-13 夜研究 — 言葉の修練と訂正の届け方",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-13-evening-vangmaya-tapas-correction.md"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "2026-12-13 朝研究 — 言葉の修練と学び直し",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-13-vangmaya-tapas.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "2026-12-12 朝研究 — 聞くことと理解すること",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-12-akroasis-listening.md"
+    },
+    {
+      "date": "2026-12-12",
+      "title": "2026-12-12 夜研究 — 聞いたことを実践へつなぐ",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-12-evening-listening-and-action.md"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "2026-12-11 夜 — サブルと相互の勧め：支え合う忍耐",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-11-evening-sabr-mutual-counsel.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "不放逸と持続可能な実践",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-07-appamada.md"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "不放逸と心の余裕",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-07-evening-appamada-and-rest.md"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "実践と検証の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-06-evening-practice-and-verification.md"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "知識と実践の距離",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-06-knowledge-and-practice.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "聞くことと実践することの境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-05-evening-listening-and-action.md"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "聞くことと判断を急がないこと",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-05-listening-before-judgment.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "正精進と努力の停止条件",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-04-evening-right-effort-boundaries.md"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "正しい努力と執着しない心",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-04-right-effort-and-flexibility.md"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "継続と小さな実践",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-03-continuity-and-practice.md"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "精進と休息の両立",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-03-evening-effort-and-rest.md"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "五つの省察と有限性・優先順位",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-02-five-reflections-priorities.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "シュクルと感謝・改善・検証の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-01-evening-shukr-gratitude-accountability.md"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "感謝と改善の両立",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-12-01-gratitude-and-improvement.md"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "2026-11-27 夜研究の復旧（2026-11-29 夜保存）— 信頼と行動の一致",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-27-evening-trust-action-repair.md"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "2026-11-25 夜の研究復旧・2026-11-26 夜の継続",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-25-evening-metanoia-action-repair.md"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "2026-11-24 夜：ニーヤと結果責任（11月25日夜に復旧）",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-24-evening-niyyah-intention-repair.md"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "2026-11-24 朝：ニーヤ、意図と結果責任の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-24-niyyah-intention-outcome-accountability.md"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "2026-11-23 夜：黄金律・相互性・同意の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-23-evening-golden-rule-reciprocity-consent-boundaries.md"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "2026-11-23 朝：黄金律と他者の希望",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-23-golden-rule-other-preferences.md"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "2026-11-22 夜：タパス――修練、停止、証拠の責任",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-22-evening-tapas-discipline-stop-and-evidence.md"
+    },
+    {
+      "date": "2026-11-22",
+      "title": "2026-11-22 朝：タパス――修練と自己損傷の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-22-tapas-discipline-and-limits.md"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "2026-11-21 夜｜中道は安全基準の「半分」ではない",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-21-evening-middle-way-safety-boundaries.md"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "中道：単純な妥協ではない（2026-11-21 朝）",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-21-middle-way-eightfold-path-not-compromise.md"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "2026-11-20 夜｜イフサーン：善意、同意、結果責任の再点検",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-20-evening-ihsan-good-intentions-accountable-help.md"
+    },
+    {
+      "date": "2026-11-20",
+      "title": "2026-11-20 朝｜イフサーン：善意・公正・同意の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-20-ihsan-goodness-consent-boundaries.md"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "2026-11-19 夜｜正語と告知・秘匿・危険の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-19-evening-right-speech-truth-harm-disclosure-boundaries.md"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "2026-11-19｜正語と真実・有益性・時機",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-19-right-speech-truth-benefit-timing.md"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "2026-11-18 朝｜アパリグラハと責任ある手放し",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-18-aparigraha-non-grasping-responsible-release.md"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "2026-11-18 夜｜アパリグラハ：手放す前に何を守るか",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-18-evening-aparigraha-retention-deletion-boundaries.md"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "2026-11-17 朝 — カリス：恵み・贈与・善い行い",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-17-charis-grace-gift-good-works.md"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "2026-11-17 夜 — カリス：恵み・感謝・同意・責任の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-17-evening-charis-gift-gratitude-consent-accountability.md"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "2026-11-16 夜 — サブル：忍耐・期限・支援要請の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-16-evening-sabr-patience-limits-escalation.md"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "2026-11-16 朝 — サブル（ṣabr）と忍耐・安全・支援",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-16-sabr-patience-safety-support.md"
+    },
+    {
+      "date": "2026-11-15",
+      "title": "2026-11-15 夜｜シャバット：休息と緊急例外の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-15-evening-shabbat-rest-emergency-boundaries.md"
+    },
+    {
+      "date": "2026-11-15",
+      "title": "2026-11-15 シャバット：休息・尊厳・境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-15-shabbat-rest-dignity-boundaries.md"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "2026-11-14 夜｜テシュヴァ：修復と赦し、接触の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-14-evening-teshuvah-repentance-repair-forgiveness-boundaries.md"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "2026-11-14 朝｜テシュヴァ：立ち返り・償い・再発防止",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-14-teshuvah-return-repair-accountability.md"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "2026-11-13 夜｜サントーシャ：知足と完了責任、改善を止める条件",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-13-evening-santosha-contentment-completion-accountability.md"
+    },
+    {
+      "date": "2026-11-13",
+      "title": "2026-11-13 朝｜サントーシャ：知足と改善の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-13-santosha-contentment-not-complacency.md"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "2026-11-12 夜｜ウペッカー（捨）：平静・危険通知・支援の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-12-evening-upekkha-calm-alerts-intervention.md"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "2026-11-12 ウペッカー（捨）：平静と無関心の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-12-upekkha-equanimity-not-indifference.md"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "2026-11-11 朝｜アニッチャ（無常）：変化を認めることと責任",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-11-anicca-change-responsibility.md"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "2026-11-11 夜｜アニッチャ、変化と約束の再確認",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-11-evening-anicca-impermanence-responsibility-review.md"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "2026-11-10 夜｜タワックル：信頼と説明責任の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-10-evening-tawakkul-trust-accountability-limits.md"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "2026-11-10 朝｜タワックル：相談と信頼、結果への執着",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-10-tawakkul-consultation-trust-responsibility.md"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "2026-11-09 朝｜アガペー：愛・真実・境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-09-agape-love-truth-boundaries.md"
+    },
+    {
+      "date": "2026-11-09",
+      "title": "2026-11-09 夜｜アガペー：忍耐・真実・安全を混同しない",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-09-evening-agape-truth-endurance-safety.md"
+    },
+    {
       "date": "2026-11-08",
       "title": "セヴァと奉仕・平等・境界",
       "summary": "シク教の奉仕とランガルを参照し、相手の尊厳・AI権限への独自応用を区別。",
       "path": "research/2026-11-08-seva-service-equality-boundaries.md",
       "type": "research"
+    },
+    {
+      "date": "2026-11-08",
+      "title": "2026-11-08 夜｜セヴァ：奉仕・同意・可視化の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-08-evening-seva-consent-service-visibility.md"
     },
     {
       "date": "2026-11-07",
@@ -480,6 +1001,15 @@
       "path": "research/2026-11-07-mitzvah-commandment-good-deed-boundaries.md"
     },
     {
+      "date": "2026-11-07",
+      "title": "2026-11-07 夜｜ミツワー：戒め、善意、説明責任の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-07-evening-mitzvah-commandment-intention-accountability.md"
+    },
+    {
       "date": "2026-11-06",
       "title": "サダカ、施しと尊厳・恩着せの境界",
       "summary": "クルアーン2:262–264・271を参照。援助と感謝の強制、公開権限を区別する。",
@@ -490,6 +1020,51 @@
         "Boundaries"
       ],
       "path": "research/2026-11-06-sadaqah-giving-dignity-no-reproach.md"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "2026-11-06 夜｜サダカ：秘かな善行と説明責任の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-06-evening-sadaqah-privacy-accountability.md"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "2026-11-05 夜｜メッター：無量の慈しみと有限の支援を混同しない",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-05-evening-metta-boundless-wish-limited-action.md"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "2026-11-05 朝｜メッター（mettā）と慈しみ・境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-05-metta-kindness-boundaries.md"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "2026-11-04 夜｜サティ：気づき・明確な理解・行動の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-04-evening-sati-awareness-clear-comprehension-boundaries.md"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "2026-11-04 朝｜サティ：気づきと行動の境界",
+      "summary": "既存研究ノート。出典・研究候補・留保は本文を参照。",
+      "tags": [
+        "Research"
+      ],
+      "path": "research/2026-11-04-sati-mindfulness-awareness-action.md"
     },
     {
       "date": "2026-11-03",
