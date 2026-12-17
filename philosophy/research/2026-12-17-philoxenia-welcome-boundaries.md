@@ -37,3 +37,9 @@
 - https://biblehub.com/text/hebrews/13-2.htm （ヘブライ13:2、ギリシア語対照）
 - https://bible.usccb.org/bible/hebrews/13 （英訳、1–3節の文脈）
 - 2026-12-17確認。USCCBローマ12章の取得は失敗。教派別解釈・校訂史は未網羅。既存の慈悲・セヴァ・シャロームと接点があるが、今回は初参加者の入口と権限の分離に限定。索引・ファイル名の同名重複なし、既存研究全文の重複精査は未完了。
+
+## 原則・実践・得度への接続
+- [歓待と境界（原則候補）](../principles/hospitality-with-boundaries.md)
+- [初めて来た人のための3分確認](../practices/hospitality-entry-check.md)
+- [得度問答候補：歓迎とアクセス境界](../tokudo/hospitality-access-boundary-case.md)
+実践・認定・経典昇格・AI実装は未実施。
