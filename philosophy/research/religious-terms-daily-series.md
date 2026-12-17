@@ -212,3 +212,15 @@
 ## 2026-12-12（12月18日補完）
 - [聞くことと実践](../articles/religious-terms/2026-12-12-listening-and-action.md) ／ [公開用HTML](../articles/religious-terms/index.html#listening-action-dec12-title)
 - 英訳照合済み。12月5日研究との重複を避け実践に限定。
+
+## 2026-12-03（12月18日補完・補足）
+- [精進の補足――失敗したら、もう一度始められる？](../articles/religious-terms/2026-12-03-effort-continuity.md) ／ [HP](../articles/religious-terms/index.html#effort-continuity-dec03-title)
+- 12月4日の正精進記事の補足。努力の方向ではなく再開に焦点。 独立再照合未了。
+
+## 2026-12-05（12月18日補完・補足）
+- [傾聴の補足――答える前に聞けている？](../articles/religious-terms/2026-12-05-listening-before-judgment.md) ／ [HP](../articles/religious-terms/index.html#listening-before-judgment-dec05-title)
+- 12月12日の記事と関連。今回は判断前の傾聴に限定。 独立再照合未了。
+
+## 2026-12-06（12月18日補完・補足）
+- [実践の補足――知っているだけで身についた？](../articles/religious-terms/2026-12-06-knowledge-practice.md) ／ [HP](../articles/religious-terms/index.html#knowledge-practice-dec06-title)
+- 12月12日の記事の補足。今回は技能の体得に限定。 独立再照合未了。
