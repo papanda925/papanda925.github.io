@@ -208,3 +208,7 @@
 ## 2026-12-11（第21回補足・12月18日補完）
 - [支え合う忍耐](../articles/religious-terms/2026-12-11-sabr-mutual-counsel.md) ／ [公開用HTML](../articles/religious-terms/index.html#sabr-mutual-title)
 - 新規番号なし。103:3再照合済み。
+
+## 2026-12-12（12月18日補完）
+- [聞くことと実践](../articles/religious-terms/2026-12-12-listening-and-action.md) ／ [公開用HTML](../articles/religious-terms/index.html#listening-action-dec12-title)
+- 英訳照合済み。12月5日研究との重複を避け実践に限定。
