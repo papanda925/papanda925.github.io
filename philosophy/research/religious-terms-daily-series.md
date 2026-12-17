@@ -224,3 +224,7 @@
 ## 2026-12-06（12月18日補完・補足）
 - [実践の補足――知っているだけで身についた？](../articles/religious-terms/2026-12-06-knowledge-practice.md) ／ [HP](../articles/religious-terms/index.html#knowledge-practice-dec06-title)
 - 12月12日の記事の補足。今回は技能の体得に限定。 独立再照合未了。
+
+## 2026-12-18
+- [タバイユン](../articles/religious-terms/2026-12-18-tabayyun.md) ／ [HP](../articles/religious-terms/index.html#tabayyun-title)
+- 49:6原文・英訳確認。経典未昇格。
