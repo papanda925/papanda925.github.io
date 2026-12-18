@@ -228,3 +228,11 @@
 ## 2026-12-18
 - [タバイユン](../articles/religious-terms/2026-12-18-tabayyun.md) ／ [HP](../articles/religious-terms/index.html#tabayyun-title)
 - 49:6原文・英訳確認。経典未昇格。
+
+## 2026-11-26（12月18日補完・第30回補足）
+- [メタノイア補足――反省会から再発防止へ](../articles/religious-terms/2026-11-26-metanoia-prevention.md) ／ [HP](../articles/religious-terms/index.html#metanoia-prevention-title)
+- 既存出典確認記録を再利用。独立再照合未了。
+
+## 2026-11-27（12月18日補完・第30回補足）
+- [メタノイア補足――信頼は約束だけで戻る？](../articles/religious-terms/2026-11-27-metanoia-trust.md) ／ [HP](../articles/religious-terms/index.html#metanoia-trust-title)
+- 既存出典確認記録を再利用。独立再照合未了。
