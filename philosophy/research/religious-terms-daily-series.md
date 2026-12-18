@@ -236,3 +236,19 @@
 ## 2026-11-27（12月18日補完・第30回補足）
 - [メタノイア補足――信頼は約束だけで戻る？](../articles/religious-terms/2026-11-27-metanoia-trust.md) ／ [HP](../articles/religious-terms/index.html#metanoia-trust-title)
 - 既存出典確認記録を再利用。独立再照合未了。
+
+## 2026-11-28（12月18日補完）
+- [選択と責任](../articles/religious-terms/2026-11-28-five-reflections-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-11-28)
+- 既刊出典再利用、独立再照合未了。
+
+## 2026-11-29（12月18日補完）
+- [休息と節度](../articles/religious-terms/2026-11-29-rest-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-11-29)
+- 既刊出典再利用、独立再照合未了。
+
+## 2026-11-30（12月18日補完）
+- [感謝と相互性](../articles/religious-terms/2026-11-30-gratitude-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-11-30)
+- 既刊出典再利用、独立再照合未了。
+
+## 2026-12-08（12月18日補完）
+- [継続と修復](../articles/religious-terms/2026-12-08-repair-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-08)
+- 既刊出典再利用、独立再照合未了。
