@@ -264,3 +264,7 @@
 ## 2026-12-14（12月19日補完）
 - [学びと訂正](../articles/religious-terms/2026-12-14-learning-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-14)
 - 公開検索本文確認、経典未昇格。
+
+## 2026-12-19（12月20日新規補完）
+- [ソフィア――反対されたら、負けなの？](../articles/religious-terms/2026-12-19-sophia.md) ／ [HP](../articles/religious-terms/index.html#sophia-dec19-title)
+- ヤコブ3:13–18英訳・注記確認。朝原稿未確認、経典未昇格。
