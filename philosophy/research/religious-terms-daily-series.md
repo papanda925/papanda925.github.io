@@ -268,3 +268,6 @@
 ## 2026-12-19（12月20日新規補完）
 - [ソフィア――反対されたら、負けなの？](../articles/religious-terms/2026-12-19-sophia.md) ／ [HP](../articles/religious-terms/index.html#sophia-dec19-title)
 - ヤコブ3:13–18英訳・注記確認。朝原稿未確認、経典未昇格。
+
+## 2026-12-20
+- [フィラデルフィア――相談されたら、すぐ助言する？](../articles/religious-terms/2026-12-20-philadelphia.md) ／ [HP](../articles/religious-terms/index.html#philadelphia-title)
