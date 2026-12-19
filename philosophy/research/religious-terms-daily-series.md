@@ -252,3 +252,15 @@
 ## 2026-12-08（12月18日補完）
 - [継続と修復](../articles/religious-terms/2026-12-08-repair-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-08)
 - 既刊出典再利用、独立再照合未了。
+
+## 2026-12-09（12月19日補完）
+- [知識を行動に移す](../articles/religious-terms/2026-12-09-practice-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-09)
+- 公開検索本文確認、経典未昇格。
+
+## 2026-12-10（12月19日補完）
+- [慈悲と慈愛](../articles/religious-terms/2026-12-10-compassion-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-10)
+- 公開検索本文確認、経典未昇格。
+
+## 2026-12-14（12月19日補完）
+- [学びと訂正](../articles/religious-terms/2026-12-14-learning-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-14)
+- 公開検索本文確認、経典未昇格。
