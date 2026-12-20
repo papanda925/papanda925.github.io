@@ -16,3 +16,9 @@
 
 ## 出典・留保
 https://bible.usccb.org/bible/romans/12（2026-12-20英訳・注記確認）。原語校訂・教派差未検証。生活例とオチは創作。
+
+## 夜の補足（2026-12-20）
+ローマ12:18は可能な限り平和を求めるという条件を含む。共感を理由に危険な関係への復帰を強制しない（独自応用）。USCCBとESVの英訳、Scripture4Allの10節対訳を再照合。批判校訂・教派差は未検証。
+- https://www.esv.org/verses/Romans%2B12%3A10%E2%80%9318/
+- https://www.scripture4all.org/OnlineInterlinear/NTpdf/rom12.pdf
+- [夜研究](../../research/2026-12-20-evening-philadelphia-boundaries.md)
