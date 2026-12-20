@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-20",
-  "version": "0.4.71",
+  "version": "0.4.72",
   "project": {
     "title": "Human × AI Philosophy Lab",
     "subtitle": "世界の宗教・哲学・生き方から、人間とAIエージェントに使えるエッセンスを抽出する"
@@ -14,6 +14,11 @@
     "humor_type": "生活あるある"
   },
   "updates": [
+    {
+      "date": "2026-12-20",
+      "title": "夜研究：兄弟愛と支援の境界",
+      "summary": "朝の日次を保持し出典と反例を追加。"
+    },
     {
       "date": "2026-12-20",
       "title": "フィラデルフィアと相手の喜び・悲しみ",
@@ -483,6 +488,16 @@
     }
   ],
   "research": [
+    {
+      "date": "2026-12-20",
+      "title": "兄弟愛と支援の境界",
+      "summary": "ローマ12章の英訳・10節対訳を再照合。共感と判断権を区別する独自応用。",
+      "tags": [
+        "Christianity",
+        "Boundaries"
+      ],
+      "path": "research/2026-12-20-evening-philadelphia-boundaries.md"
+    },
     {
       "date": "2026-12-20",
       "title": "フィラデルフィアと相手の喜び・悲しみ",
