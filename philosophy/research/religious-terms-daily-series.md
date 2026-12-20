@@ -271,3 +271,7 @@
 
 ## 2026-12-20
 - [フィラデルフィア――相談されたら、すぐ助言する？](../articles/religious-terms/2026-12-20-philadelphia.md) ／ [HP](../articles/religious-terms/index.html#philadelphia-title)
+
+## 2026-12-21
+- [イルム――確認したつもりになっていない？](../articles/religious-terms/2026-12-21-ilm.md) ／ [HP](../articles/religious-terms/index.html#ilm-title)
+- クルアーン17:36。12月18日タバイユンとの差は報告者自身の証拠責任。
