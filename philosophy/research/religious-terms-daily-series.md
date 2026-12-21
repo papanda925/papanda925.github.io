@@ -275,3 +275,6 @@
 ## 2026-12-21
 - [イルム――確認したつもりになっていない？](../articles/religious-terms/2026-12-21-ilm.md) ／ [HP](../articles/religious-terms/index.html#ilm-title)
 - クルアーン17:36。12月18日タバイユンとの差は報告者自身の証拠責任。
+
+## 2026-12-22
+- [正命――成果が出れば、手段は何でもいい？](../articles/religious-terms/2026-12-22-right-livelihood.md) ／ [HP](../articles/religious-terms/index.html#right-livelihood-title)
