@@ -29,3 +29,10 @@ MN 117は正命の二つの側面を区別し、AN 5.177は在家の商いを扱
 - [MN 117・Sujato英訳](https://suttacentral.net/MN117/en/sujato)
 - [AN 5.177・Thanissaro英訳](https://www.dhammatalks.org/suttas/AN/AN5_177.html)
 - [夜研究](../../research/2026-12-22-evening-right-livelihood-incentives.md)
+
+## 翻訳の版差（2026-12-22追加）
+AN 5.177のパーリ語 sattavaṇijjā は、Thanissaroの旧英訳では人間の取引、現行英訳では生き物の取引と訳されている。これは同一翻訳者の版差であり、宗派差の証拠ではない。在家信者への教えという文脈を保ち、現代の職業に一律に適用しない。
+
+- [パーリ語掲載版](https://dhammatalks.net/suttacentral/sc2016/sc/pi/an5.177.html)
+- [旧英訳](https://accesstoinsight.org/tipitaka/an/an05/an05.177.than)
+- [現行英訳](https://www.dhammatalks.org/suttas/AN/AN5_177.html)
