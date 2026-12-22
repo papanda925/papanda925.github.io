@@ -18,3 +18,8 @@
 - https://bible.usccb.org/bible/matthew/3 （11月26日取得確認記録を再利用。今回独立再取得なし。）
 - [関連研究](../../research/2026-11-25-evening-metanoia-action-repair.md)
 - [第30回](2026-11-25-metanoia.md) の補足として扱う。教派差・原語校訂・全既刊との重複精査は未了。経典未昇格。
+
+## 2026-12-22 出典再照合
+- https://bible.usccb.org/bible/matthew/3
+- 3:2,8の悔い改めと行動の実を英訳で確認。再発防止は独自応用。
+- 原語校訂・宗派別注釈・全既刊比較は未了。過去の未取得記録は当時の履歴として保持。
