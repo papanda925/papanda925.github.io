@@ -22,3 +22,10 @@
 原語校訂・宗派差・全既刊本文重複は未検証。連載索引とHTMLの同名検索では該当なし。経典未昇格。
 
 [研究ノート](../../research/2026-12-22-right-livelihood.md)
+
+## 夜の補足（2026-12-22）
+MN 117は正命の二つの側面を区別し、AN 5.177は在家の商いを扱う。現代の仕事では、評価指標のために事実や権限を曲げないという独自応用を考える。生活上の制約を抱える人を責めない。
+
+- [MN 117・Sujato英訳](https://suttacentral.net/MN117/en/sujato)
+- [AN 5.177・Thanissaro英訳](https://www.dhammatalks.org/suttas/AN/AN5_177.html)
+- [夜研究](../../research/2026-12-22-evening-right-livelihood-incentives.md)
