@@ -21,3 +21,8 @@
 - https://www.biblegateway.com/passage/?search=James+1%3A19-25&version=NRSVUE
 - [既存研究](../../research/2026-12-06-knowledge-and-practice.md)
 - 12月12日の記事の補足。今回は技能の体得に限定。 既存の英訳確認記録を再利用。今回の直接取得は失敗したため独立再照合未了。経典未昇格。
+
+## 2026-12-22 出典再照合
+- https://bible.usccb.org/bible/james/1
+- 1:22–25英訳確認。技能習得は独自応用。
+- 原語校訂・宗派別注釈・全既刊比較は未了。過去の未取得記録は当時の履歴として保持。
