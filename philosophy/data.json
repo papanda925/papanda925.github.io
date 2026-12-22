@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-22",
-  "version": "0.4.74",
+  "version": "0.4.75",
   "project": {
     "title": "Human × AI Philosophy Lab",
     "subtitle": "世界の宗教・哲学・生き方から、人間とAIエージェントに使えるエッセンスを抽出する"
@@ -14,6 +14,11 @@
     "humor_type": "生活あるある"
   },
   "updates": [
+    {
+      "date": "2026-12-22",
+      "title": "正命と評価指標の境界",
+      "summary": "MN 117・AN 5.177英訳を比較。朝の日次は維持。"
+    },
     {
       "date": "2026-12-22",
       "title": "正命と夜研究補完",
@@ -499,6 +504,17 @@
     }
   ],
   "research": [
+    {
+      "date": "2026-12-22",
+      "title": "正命と評価指標の境界",
+      "summary": "MN 117は正命の二つの側面を区別し、AN 5.177は在家の商いを扱う。現代の仕事では、評価指標のために事実や権限を曲げないという独自応用を考える。生活上の制約を抱える人を責めない。",
+      "tags": [
+        "Buddhism",
+        "Ethics",
+        "Incentives"
+      ],
+      "path": "research/2026-12-22-evening-right-livelihood-incentives.md"
+    },
     {
       "date": "2026-12-22",
       "title": "正命と仕事の手段",
