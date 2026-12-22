@@ -1,3 +1,6 @@
+## 2026-12-22 夜研究
+- [正命と評価指標の境界](2026-12-22-evening-right-livelihood-incentives.md)
+
 ## 2026-12-22 朝研究
 - [正命と仕事の手段](2026-12-22-right-livelihood.md)
 
