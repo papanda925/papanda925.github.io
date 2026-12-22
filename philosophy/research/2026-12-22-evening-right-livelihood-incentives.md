@@ -31,3 +31,10 @@ MN 117は正命を世間的な善行に関わるものと出世間的な道の�
 - https://www.dhammatalks.net/suttacentral/sc2016/sc/en/an5.177.html — 旧英訳掲載版
 
 原語校訂・宗派差・現代職業への個別適用は未検証。朝の日次を変更しない。経典昇格なし。
+
+## 追加原文照合（2026-12-22）
+AN 5.177のパーリ語掲載二版で sattavaṇijjā と upāsakena akaraṇīyā を確認。後者は在家信者が行うべきでないという文脈。Thanissaroの旧版は人間の取引、現行版は生き物の取引と訳す。同一翻訳者の版差であり、宗派差の証拠ではない。現代の職業分類への一律適用は保留する。
+- https://dhammatalks.net/suttacentral/sc2016/sc/pi/an5.177.html
+- https://obo.genaud.net/dhamma-vinaya/pali/an/05_fives/an05.177.pali.bd.htm
+- https://accesstoinsight.org/tipitaka/an/an05/an05.177.than
+- https://www.dhammatalks.org/suttas/AN/AN5_177.html
