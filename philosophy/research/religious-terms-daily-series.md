@@ -278,3 +278,5 @@
 
 ## 2026-12-22
 - [正命――成果が出れば、手段は何でもいい？](../articles/religious-terms/2026-12-22-right-livelihood.md) ／ [HP](../articles/religious-terms/index.html#right-livelihood-title)
+
+- 翻訳の版差（2026-12-22追加）：AN 5.177の同一翻訳者の版差を記事とHTMLに補足。宗派差とは断定しない。
