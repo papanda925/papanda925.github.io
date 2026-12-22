@@ -19,3 +19,8 @@
 - [朝研究](../../research/2026-12-12-akroasis-listening.md)
 - [夜研究](../../research/2026-12-12-evening-listening-and-action.md)
 - [12月5日研究](../../research/2026-12-05-listening-before-judgment.md) と傾聴の主題が重なるため、本稿は実践と結果確認に焦点を限定。教派別注釈・全研究の重複精査は未了。経典未昇格。
+
+## 2026-12-22 出典再照合
+- https://bible.usccb.org/bible/james/1
+- 1:19–25英訳確認。引き受けた依頼の実践・結果確認に限定。
+- 原語校訂・宗派別注釈・全既刊比較は未了。過去の未取得記録は当時の履歴として保持。
