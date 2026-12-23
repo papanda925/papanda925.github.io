@@ -1,3 +1,6 @@
+## 2026-12-23 夜研究（12月24日補完）
+- [正精進と努力の方向](2026-12-23-evening-effort-direction.md)
+
 ## 2026-12-22 夜研究
 - [正命と評価指標の境界](2026-12-22-evening-right-livelihood-incentives.md)
 
