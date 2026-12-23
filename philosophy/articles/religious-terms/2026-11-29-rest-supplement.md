@@ -18,3 +18,8 @@
 - [関連既刊](2026-12-07-appamada.md)
 - https://accesstoinsight.org/tipitaka/kn/dhp/dhp.02.budd.html
 - 既刊と宗教的主題を共有するため補足扱い。日次の生活上の問いに限定。出典は既刊の記録を再利用し、今回の独立再取得・原語校訂・全件重複精査は未実施。経典未昇格。
+
+## 2026-12-24 出典再照合
+法句経21–32のBuddharakkhita英訳を検索取得。不放逸と修行の関係を確認。休息の具体的な手順は本節の直接の指示ではなく独自応用。
+- https://accesstoinsight.org/tipitaka/kn/dhp/dhp.02.budd
+原語の批判校訂・宗派別注釈・全既刊比較は未実施。過去の記録は履歴として保持する。
