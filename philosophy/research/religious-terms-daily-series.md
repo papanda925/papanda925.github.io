@@ -215,7 +215,7 @@
 
 ## 2026-12-03（12月18日補完・補足）
 - [精進の補足――失敗したら、もう一度始められる？](../articles/religious-terms/2026-12-03-effort-continuity.md) ／ [HP](../articles/religious-terms/index.html#effort-continuity-dec03-title)
-- 12月4日の正精進記事の補足。努力の方向ではなく再開に焦点。 独立再照合未了。
+- 12月4日の正精進記事の補足。努力の方向ではなく再開に焦点。12月23日パーリ語対訳・英訳再照合済み。
 
 ## 2026-12-05（12月18日補完・補足）
 - [傾聴の補足――答える前に聞けている？](../articles/religious-terms/2026-12-05-listening-before-judgment.md) ／ [HP](../articles/religious-terms/index.html#listening-before-judgment-dec05-title)
@@ -251,11 +251,11 @@
 
 ## 2026-12-08（12月18日補完）
 - [継続と修復](../articles/religious-terms/2026-12-08-repair-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-08)
-- 既刊出典再利用、独立再照合未了。
+- 既刊出典再利用。11月26日補足と実質的に重複、独立記事に数えない。
 
 ## 2026-12-09（12月19日補完）
 - [知識を行動に移す](../articles/religious-terms/2026-12-09-practice-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-09)
-- 公開検索本文確認、経典未昇格。
+- 公開検索本文確認。12月6日補足と実質的に重複、独立記事に数えない。経典未昇格。
 
 ## 2026-12-10（12月19日補完）
 - [慈悲と慈愛](../articles/religious-terms/2026-12-10-compassion-supplement.md) ／ [HP](../articles/religious-terms/index.html#supplement-2026-12-10)
@@ -280,3 +280,7 @@
 - [正命――成果が出れば、手段は何でもいい？](../articles/religious-terms/2026-12-22-right-livelihood.md) ／ [HP](../articles/religious-terms/index.html#right-livelihood-title)
 
 - 翻訳の版差（2026-12-22追加）：AN 5.177の同一翻訳者の版差を記事とHTMLに補足。宗派差とは断定しない。
+
+## 2026-12-23 夜（12月24日補完）
+- [正精進の補足](../articles/religious-terms/2026-12-23-effort-direction.md) ／ [HP](../articles/religious-terms/index.html#effort-direction-dec23-title)
+- SN 45.8。既刊正精進の続編、新規番号なし。朝原稿未確認。
