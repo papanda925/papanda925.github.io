@@ -1,3 +1,6 @@
+## 2026-12-26 比較注釈研究
+- 王弼注・河上公注の公開転写を比較し、研究ノート 2026-12-26-wangbi-heshanggong.md を保存。朝の日次不変。写本校訂・実装試験・公開HTTP未実施。先行追加研究も保存済み。
+
 ## 2026-12-26 朝後 手動復旧点検
 - 24日補完15記事の出典確認済み記録を再利用。25日補完と26日朝の確定日次は変更しない。
 - 正本HTMLの対象導線検査: [{"anchor":"eirene-title","id":true,"top":true},{"anchor":"five-reflections-compassion-title","id":true,"top":true},{"anchor":"bu-zheng-dec26-title","id":true,"top":true}]。
