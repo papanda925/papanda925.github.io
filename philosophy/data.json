@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-26",
-  "version": "0.4.81",
+  "version": "0.4.82",
   "project": {
     "title": "Human × AI Philosophy Lab",
     "subtitle": "世界の宗教・哲学・生き方から、人間とAIエージェントに使えるエッセンスを抽出する"
@@ -14,6 +14,12 @@
     "humor_type": "生活あるある"
   },
   "updates": [
+    {
+      "date": "2026-12-26",
+      "title": "道教の慈と仏教の慈悲――支援と支配の境界",
+      "summary": "比較研究追加、朝の日次維持。",
+      "type": "research"
+    },
     {
       "date": "2026-12-26",
       "title": "不争と慈の比較――王弼注と河上公注",
@@ -527,6 +533,18 @@
     }
   ],
   "research": [
+    {
+      "date": "2026-12-26",
+      "title": "道教の慈と仏教の慈悲――支援と支配の境界",
+      "summary": "道徳経67章とSnp 1.8・DN 13の比較、六反例。",
+      "tags": [
+        "道教",
+        "仏教",
+        "慈悲",
+        "AI倫理"
+      ],
+      "path": "research/2026-12-26-daoist-buddhist-compassion.md"
+    },
     {
       "date": "2026-12-26",
       "title": "不争と慈の比較――王弼注と河上公注",
