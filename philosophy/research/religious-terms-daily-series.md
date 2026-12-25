@@ -291,3 +291,7 @@
 
 ## 2026-12-25（26日新規補完）
 - [エイレーネー](../articles/religious-terms/2026-12-25-eirene.md) ／ [HP版](../articles/religious-terms/index.html#eirene-title)
+
+## 2026-12-26 補足（新規番号なし）
+- [不争の補足――支援を断れる仕組みはある？](../articles/religious-terms/2026-12-26-bu-zheng.md) ／ [HP版](../articles/religious-terms/index.html#bu-zheng-dec26-title)
+- 12月15日夜研究と重複するため補足扱い。
