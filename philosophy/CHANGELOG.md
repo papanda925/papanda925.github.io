@@ -1,3 +1,9 @@
+## 2026-12-26 朝研究・公開同期
+- 道徳経66章の公開転写・訳を確認。不争と支援の拒否・取消可能性を研究。12月15日夜研究との重複を確認し、独立連載番号を付けず補足扱いに修正。
+- 研究・記事・日次3件新規保存、研究と記事の補足修正2件、JSON v0.4.79・研究索引・連載索引・連載HTML・トップHTMLの5件更新。各書込みmain読戻し完全一致。日次6項目一致、トップリンク・連載アンカー存在確認。
+- 研究 2f51d9c2dc58da85c12b3f30cc9791047d1b4457、記事 54d5b071826a9c8a600d8d15bae4baaba949d695、日次 af1f1a5386443c97fbb040e7d418f7984d50d8e5、JSON fee9a3fc9adc48ee7de002573402ed9ea0032852、研究索引 79e93b7e9fbba57e853ebeabc308c578e1fd9df4、連載索引 0ce718d6aa25fabd7c98eabfb3f72fcfaf46c478、HTML 487ca3ca06c9e14ed1cec21e27dca92a8bff2ea2、トップ 421c0da4959fe732c10e7c3f57caeb51fb781977。
+- 公開HTTP、写本画像、全既刊意味重複、AI実装、経典昇格は未確認・未実施。次回は当日夜研究を優先し、必要なら独立題材の補完を検討。
+
 ## 2026-12-26 公開復旧（24・25日分）
 - 24日の確定日次・研究・記事を維持。25日夜研究を基に朝欠落分の研究・記事・日次を新規補完（原朝稿の復元ではない）。3件保存・読戻し一致。
 - 公開JSON v0.4.78、研究索引、連載索引、連載HTML、トップ導線を更新。JSON初回文字列比較は不一致、再取得したJSONの25日日次6項目は [["theme",true],["human",true],["agent",true],["calm",true],["humor",true],["humor_type",true]]。導線・アンカー検査 [["eirene-title",true,true],["five-reflections-compassion-title",true,true]]。
