@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-26",
-  "version": "0.4.82",
+  "version": "0.4.83",
   "project": {
     "title": "Human × AI Philosophy Lab",
     "subtitle": "世界の宗教・哲学・生き方から、人間とAIエージェントに使えるエッセンスを抽出する"
@@ -14,6 +14,12 @@
     "humor_type": "生活あるある"
   },
   "updates": [
+    {
+      "date": "2026-12-26",
+      "title": "四無量心の喜と捨――支援を持続させる平静",
+      "summary": "追加研究。朝の日次維持。",
+      "type": "research"
+    },
     {
       "date": "2026-12-26",
       "title": "道教の慈と仏教の慈悲――支援と支配の境界",
@@ -533,6 +539,17 @@
     }
   ],
   "research": [
+    {
+      "date": "2026-12-26",
+      "title": "四無量心の喜と捨――支援を持続させる平静",
+      "summary": "DN 13・SN 46.54と現代解説、喜と捨の六反例。",
+      "tags": [
+        "仏教",
+        "四無量心",
+        "AI倫理"
+      ],
+      "path": "research/2026-12-26-brahmavihara-joy-equanimity.md"
+    },
     {
       "date": "2026-12-26",
       "title": "道教の慈と仏教の慈悲――支援と支配の境界",
