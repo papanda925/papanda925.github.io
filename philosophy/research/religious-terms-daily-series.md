@@ -284,3 +284,10 @@
 ## 2026-12-23 夜（12月24日補完）
 - [正精進の補足](../articles/religious-terms/2026-12-23-effort-direction.md) ／ [HP](../articles/religious-terms/index.html#effort-direction-dec23-title)
 - SN 45.8。既刊正精進の続編、新規番号なし。朝原稿未確認。
+
+
+## 2026-12-24 補足（新規連載番号なし）
+- [五随念の補足](../articles/religious-terms/2026-12-24-five-reflections-compassion.md) ／ [HP版](../articles/religious-terms/index.html#five-reflections-compassion-title)
+
+## 2026-12-25（26日新規補完）
+- [エイレーネー](../articles/religious-terms/2026-12-25-eirene.md) ／ [HP版](../articles/religious-terms/index.html#eirene-title)
