@@ -295,3 +295,7 @@
 ## 2026-12-26 補足（新規番号なし）
 - [不争の補足――支援を断れる仕組みはある？](../articles/religious-terms/2026-12-26-bu-zheng.md) ／ [HP版](../articles/religious-terms/index.html#bu-zheng-dec26-title)
 - 12月15日夜研究と重複するため補足扱い。
+
+## 2026-12-27
+- [仁政――管理する人のために、組織はあるの？](../articles/religious-terms/2026-12-27-renzheng.md) ／ [HP版](../articles/religious-terms/index.html#renzheng-title)
+- 孟子3A.3・7B.14漢文確認。経典未昇格。
