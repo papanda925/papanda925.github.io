@@ -1,3 +1,8 @@
+## 2026-12-26 夜研究
+- 2026-12-26-evening.md 保存・読戻し一致（441c40f7fdd7ac45c296fe8ec3345fac000df502）。道徳経66章、マルコ10:42–45、クルアーン4:58を再取得比較。朝日次維持。公開トップ取得エラー: URL is not accessible via this tool。HTTP状態不明。原語校訂・実装未実施。
+- 当日記事取得=true、連載アンカー=true、トップリンク=true、連載索引=true。
+- 先行同期結果: [{"p":"research/README.md","commit":"6fe00074725aa179383f343fbd546cb595343c64","match":true},{"p":"data.json","commit":"113f1b19604dfecf14f0a143a05c3d400adce784","match":true},{"p":"CHANGELOG.md","commit":"7503138858e15a1a872323a47618955ad27d45b8","match":true}]
+
 ## 2026-12-26 赦しと責任の比較研究
 - 2026-12-26-forgiveness-justice-safety.md を追加。経典英訳・クルアーン原文と英訳・論語引用を検索取得。六反例の机上検証。朝の日次維持。原語全文・独立漢文校訂版・実装試験・公開HTTP未確認。
 
