@@ -1,3 +1,8 @@
+## 2026-12-28 朝研究（v0.4.93）
+- 研究・記事・日次新規保存、全文読戻し一致：f463c007e9ef75b73e527ff636b5d65a1f63e637 / e533aad132eb4f4dc784ec5bc536bef328b8cc35 / 0d204280d6e5fca661a29be6589e9eae7d1e1d2f。
+- JSON・研究索引・連載索引・連載HTML・トップ・CHANGELOGの6件全文一致。最終同期コミット bd97f5527e4e4c9e4cec4d423f334d889cdf63cd。
+- 検査 {"dailySix":true,"series":true,"anchor":true,"top":true,"research":true}。11月8日セヴァ既刊の補足（原典と持続可能性）、新規番号なし。公開トップ取得エラー: URL is not accessible via this tool。HTTP状態未確認。原語校訂・実装試験未実施、経典昇格なし。
+
 ## 2026-12-27 夜研究（v0.4.92）
 - 夜研究保存・全文読戻し一致 c3ebf7ff15e6bf8beb2713ed334db4a89fef8fd4。研究索引・JSON・CHANGELOGも全文一致（77c1f8dcf1601548528891a5f273310abe8f72f5 / 541408c68138a236cc8f7e32e7d2ff92ca6cdc81 / 11b7480ee3614a4e7509c82917c8c3c46843b01d）。
 - 朝記事取得済み、点検結果 {"dailyShaUnchanged":true,"dailySix":true,"series":true,"anchor":true,"top":true,"morning":true}。朝日次変更なし。ユーザーによる先行目視確認は問題なしとの報告。今回の公開HTTPは未確認。原語校訂・実装試験未実施。経典昇格なし。
