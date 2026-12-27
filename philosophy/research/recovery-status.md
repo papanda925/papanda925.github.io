@@ -1,3 +1,7 @@
+## 2026-12-27 夜研究（v0.4.92）
+- 夜研究保存・全文読戻し一致 c3ebf7ff15e6bf8beb2713ed334db4a89fef8fd4。研究索引・JSON・CHANGELOGも全文一致（77c1f8dcf1601548528891a5f273310abe8f72f5 / 541408c68138a236cc8f7e32e7d2ff92ca6cdc81 / 11b7480ee3614a4e7509c82917c8c3c46843b01d）。
+- 朝記事取得済み、点検結果 {"dailyShaUnchanged":true,"dailySix":true,"series":true,"anchor":true,"top":true,"morning":true}。朝日次変更なし。ユーザーによる先行目視確認は問題なしとの報告。今回の公開HTTPは未確認。原語校訂・実装試験未実施。経典昇格なし。
+
 ## 2026-12-27 手動復旧・全正本一覧照合（v0.4.91）
 - 朝の中断後、main から研究 2026-12-27-morning.md、記事 2026-12-27-renzheng.md、日次 2026-12-27.md、連載HTML・索引、研究README、公開JSON v0.4.90 を再取得し既存保存を確認。元原稿の上書きなし。日次6項目は研究・記事・日次・JSONで一致。
 - 12月26日研究13本（朝・夜・追加）と記事・日次を再取得。未掲載の luke-peace-consent-test と cross-cultural-harmony-consent の2本をJSON・研究READMEに同期し v0.4.91。既存の日次値を変更せず、元の研究・試験記録を保持。
