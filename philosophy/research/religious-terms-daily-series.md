@@ -299,3 +299,7 @@
 ## 2026-12-27
 - [仁政――管理する人のために、組織はあるの？](../articles/religious-terms/2026-12-27-renzheng.md) ／ [HP版](../articles/religious-terms/index.html#renzheng-title)
 - 孟子3A.3・7B.14漢文確認。経典未昇格。
+
+## 2026-12-28 補足（新規番号なし）
+- [セヴァの補足――見返りを求めないなら、休んではいけない？](../articles/religious-terms/2026-12-28-seva.md) ／ [HP版](../articles/religious-terms/index.html#seva-dec28-title)
+- 11月8日既刊の補足。Ang 286原文・注釈訳を確認。
