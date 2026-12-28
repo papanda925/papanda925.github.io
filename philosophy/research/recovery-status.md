@@ -1,3 +1,8 @@
+## 2026-12-28 夜研究（v0.4.94）
+- 夜研究保存・全文読戻し一致：6ecc9fa06867d1bc658319fd2cc25b4029813938。
+- 朝研究・記事・日次取得済み。日次6項目一致、連載索引・HTMLアンカー・トップ導線存在確認。原典転写・注釈訳を再確認。第三出典の Smarthistory URL と公開トップは Web 取得エラー URL is not accessible via this tool。HTTP状態未確認。朝記事の第三出典の帰属は再確認対象。朝日次変更なし、経典昇格・実装試験なし。
+- 同期結果：[{"p":"research/README.md","commit":"71e2f31cbfd82d2c331115539b4b5f25ae6c5e74","match":true},{"p":"data.json","commit":"e4cc7c5af8517c4deb53059e318472b914f42caf","match":true},{"p":"CHANGELOG.md","commit":"4998e96b3c44cbdf0366e03b5eeb421466d5fc53","match":true}]
+
 ## 2026-12-28 朝研究（v0.4.93）
 - 研究・記事・日次新規保存、全文読戻し一致：f463c007e9ef75b73e527ff636b5d65a1f63e637 / e533aad132eb4f4dc784ec5bc536bef328b8cc35 / 0d204280d6e5fca661a29be6589e9eae7d1e1d2f。
 - JSON・研究索引・連載索引・連載HTML・トップ・CHANGELOGの6件全文一致。最終同期コミット bd97f5527e4e4c9e4cec4d423f334d889cdf63cd。
