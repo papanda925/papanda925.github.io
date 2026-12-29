@@ -307,3 +307,7 @@
 ## 2026-12-29 補足（当日補完・新規番号なし）
 - [カルマ・ヨーガ――結果に執着しないなら、確認も不要？](../articles/religious-terms/2026-12-29-karma-yoga.md) ／ [HP版](../articles/religious-terms/index.html#karma-yoga-dec29-title)
 - 10月30日カルマ記事の補足。朝報告の原典確認記録を再利用。
+
+## 2026-12-30
+- [ダンマパダ（法句経）――人の間違いばかり探していない？](../articles/religious-terms/2026-12-30-dhammapada.md) ／ [HP版](../articles/religious-terms/index.html#dhammapada-dec30-title)
+- 第50–52偈のパーリ語転写・英訳を確認。既刊の無常・不放逸とは異なる自己点検の観点。
