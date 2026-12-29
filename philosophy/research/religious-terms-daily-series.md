@@ -303,3 +303,7 @@
 ## 2026-12-28 補足（新規番号なし）
 - [セヴァの補足――見返りを求めないなら、休んではいけない？](../articles/religious-terms/2026-12-28-seva.md) ／ [HP版](../articles/religious-terms/index.html#seva-dec28-title)
 - 11月8日既刊の補足。Ang 286原文・注釈訳を確認。
+
+## 2026-12-29 補足（当日補完・新規番号なし）
+- [カルマ・ヨーガ――結果に執着しないなら、確認も不要？](../articles/religious-terms/2026-12-29-karma-yoga.md) ／ [HP版](../articles/religious-terms/index.html#karma-yoga-dec29-title)
+- 10月30日カルマ記事の補足。朝報告の原典確認記録を再利用。
