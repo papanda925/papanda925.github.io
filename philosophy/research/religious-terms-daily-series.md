@@ -311,3 +311,6 @@
 ## 2026-12-30
 - [ダンマパダ（法句経）――人の間違いばかり探していない？](../articles/religious-terms/2026-12-30-dhammapada.md) ／ [HP版](../articles/religious-terms/index.html#dhammapada-dec30-title)
 - 第50–52偈のパーリ語転写・英訳を確認。既刊の無常・不放逸とは異なる自己点検の観点。
+
+## 2026-12-31
+- [ムハーサバ――反省を明日の改善につなげるには？](../articles/religious-terms/2026-12-31-muhasaba.md) ／ [HP版](../articles/religious-terms/index.html#muhasaba-dec31-title)
