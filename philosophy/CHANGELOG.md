@@ -1,3 +1,7 @@
+## 2027-01-01 過去夜研究復旧 v0.4.101
+- 12月30日夜研究の取得404を解消。会話報告と朝研究から補完し、元原稿ではない旨を明記。保存・全文一致 e6864f356f0320d44a7d11cbd5b5ac60c7c7cdad。
+- 12月31日夜研究は既存mainから取得確認（blob b374d47cf03cdcedc45c68515b7fb5cb05ec3016）。両日分のJSON・研究索引同期・全文一致：1ed88ef5bac034fc40c13fbfab253d78ff01ddf1 / 086f28d809880eaf607f7cba38aaec89eccb3e0f。検査 {"dailyUnchanged":true,"entries":true}。1月1日の日次維持。両日の夜研究保存・索引同期残件を解消。公開HTTP、独立原典再取得、写本校訂、実装試験は未確認。
+
 ## 2027-01-01 夜同期復旧 v0.4.100
 - 夜研究 research/2027-01-01-evening.md をmainから取得確認（blob 7175d6228be610b2e007399b77e2b66f07415618）。JSON・研究索引を同期し全文読戻し一致：c59c2038d7b38465778e6128fbb6442db28743d5 / 8bc957cd2b51083b7277b9b362f6dfb16834e263。
 - main検査 {"dailySix":true,"top":true,"anchor":true,"series":true,"research":true}。朝の日次変更なし。公開HTTP・写本校訂・実装試験未確認。12月30日夜補完と12月31日夜索引同期は別途残作業。経典昇格なし。
