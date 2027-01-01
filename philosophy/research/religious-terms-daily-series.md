@@ -318,3 +318,6 @@
 ## 2027-01-01
 - [時習――新年の目標を実践に変えるには？](../articles/religious-terms/2027-01-01-shixi.md) ／ [HP版](../articles/religious-terms/index.html#shixi-jan01-title)
 - 論語学而1.1、電子漢文・英訳・朱熹集注確認。
+
+## 2027-01-02
+- [慎終如始――最後の一歩も丁寧にできる？](../articles/religious-terms/2027-01-02-shinshu.md) ／ [HP版](../articles/religious-terms/index.html#shinshu-jan02-title)
