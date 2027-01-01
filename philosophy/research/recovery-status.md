@@ -1,3 +1,7 @@
+## 2027-01-01 夜同期復旧 v0.4.100
+- 夜研究 research/2027-01-01-evening.md をmainから取得確認（blob 7175d6228be610b2e007399b77e2b66f07415618）。JSON・研究索引を同期し全文読戻し一致：c59c2038d7b38465778e6128fbb6442db28743d5 / 8bc957cd2b51083b7277b9b362f6dfb16834e263。
+- main検査 {"dailySix":true,"top":true,"anchor":true,"series":true,"research":true}。朝の日次変更なし。公開HTTP・写本校訂・実装試験未確認。12月30日夜補完と12月31日夜索引同期は別途残作業。経典昇格なし。
+
 ## 2027-01-01 朝 v0.4.99
 - 時習・論語学而1.1の電子漢文、英訳、朱熹集注確認。新規3件保存・全文一致：7520c4d644bcd81a8b5a00bcdbf58ee426f8e3cb / db69f5baeecffe987582ae9287dca3252e60c871 / e2416bbbe8ac85e4c6f273bc80a589663ed5bbb1。
 - JSON・索引・HTML5件保存・全文一致。検査 {"six":6,"anchor":true,"top":true,"series":true,"research":true}。公開HTTP未確認、写本校訂・実装試験・全既刊意味重複未実施。12月30日夜補完と31日夜索引同期は残作業。経典昇格なし。
